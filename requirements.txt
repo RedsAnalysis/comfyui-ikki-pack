@@ -1,0 +1,6 @@
+opencv-python
+scikit-learn
+scipy
+
+# Optional, only needed for the Ultralytics Detector node:
+# ultralytics
