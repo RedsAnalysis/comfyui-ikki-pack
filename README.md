@@ -81,14 +81,6 @@ Install directly through the **ComfyUI Registry** or clone into your `custom_nod
 
 Restart ComfyUI after installation.
 
----
-
-## Example Workflows
-
-Example workflows are included with this project and additional workflows will be published on Civitai.
-
-**Civitai:**
-https://civitai.red/user/iKkYu_ReD
 
 ---
 
